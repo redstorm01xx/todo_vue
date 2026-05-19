@@ -1,0 +1,120 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "name": "Site E-commerce",
+      "color": "#e74c3c"
+    },
+    {
+      "id": "2",
+      "name": "App Mobile",
+      "color": "#3498db"
+    },
+    {
+      "id": "3",
+      "name": "API Backend",
+      "color": "#2ecc71"
+    }
+  ],
+  "columns": [
+    {
+      "id": "todo",
+      "title": "À Faire",
+      "tasks": [
+        "Maquettes UI",
+        "Specs techniques"
+      ]
+    },
+    {
+      "id": "progress",
+      "title": "En Cours",
+      "tasks": [
+        "API Auth",
+        "Page Login"
+      ]
+    },
+    {
+      "id": "done",
+      "title": "Terminé",
+      "tasks": [
+        "Setup projet",
+        "Config ESLint"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@taskflow.com",
+      "password": "admin123",
+      "name": "Admin"
+    },
+    {
+      "id": "2",
+      "email": "ali@taskflow.com",
+      "password": "ali123",
+      "name": "Ali"
+    },
+    {
+      "id": "3",
+      "email": "sara@taskflow.com",
+      "password": "sara123",
+      "name": "Sara"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Maquettes UI",
+      "description": "Créer les maquettes pour le site e-commerce",
+      "projectId": "1",
+      "assignedTo": "2",
+      "done": false
+    },
+    {
+      "id": "2",
+      "title": "Specs techniques",
+      "description": "Rédiger les spécifications techniques pour l'API backend",
+      "projectId": "3",
+      "assignedTo": "3",
+      "done": true
+    },
+    {
+      "id": "3",
+      "title": "API Auth",
+      "description": "Développer l'API d'authentification pour l'app mobile",
+      "projectId": "2",
+      "assignedTo": "2",
+      "done": false
+    },
+    {
+      "id": "4",
+      "title": "Page Login",
+      "description": "Créer la page de login pour l'app mobile",
+      "projectId": "2",
+      "assignedTo": null,
+      "done": false
+    },
+    {
+      "id": "5",
+      "title": "Setup projet",
+      "description": "",
+      "projectId": null,
+      "assignedTo": null,
+      "done": true
+    },
+    {
+      "id": "6",
+      "title": "Config ESLint",
+      "description": "",
+      "projectId": null,
+      "assignedTo": null,
+      "done": true
+    },
+    {
+      "id": "0bb4",
+      "title": "Test",
+      "done": false
+    }
+  ]
+}
